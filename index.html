@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Corner</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff3e0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #e65100;
+            color: white;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        h2 {
+            color: #e65100;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .food {
+            background: white;
+            width: 220px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .food img {
+            width: 180px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #e65100;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: green;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍔 FOOD CORNER</h1>
+    <p>Delicious Food Delivered With Love!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to Food Corner</h2>
+    <p>Enjoy delicious food at affordable prices.</p>
+</section>
+
+<section id="menu">
+    <h2>Our Food Menu</h2>
+
+    <div class="container">
+
+        <div class="food">
+            <img src="https://placehold.co/180x140?text=Pizza"
+                 alt="Pizza">
+            <h3>Pizza 🍕</h3>
+            <p>Price: ₹199</p>
+            <button onclick="order('Pizza',199)">
+                Order Now
+            </button>
+        </div>
+
+        <div class="food">
+            <img src="https://placehold.co/180x140?text=Burger"
+                 alt="Burger">
+            <h3>Burger 🍔</h3>
+            <p>Price: ₹99</p>
+            <button onclick="order('Burger',99)">
+                Order Now
+            </button>
+        </div>
+
+        <div class="food">
+            <img src="https://placehold.co/180x140?text=Fries"
+                 alt="French Fries">
+            <h3>French Fries 🍟</h3>
+            <p>Price: ₹79</p>
+            <button onclick="order('French Fries',79)">
+                Order Now
+            </button>
+        </div>
+
+        <div class="food">
+            <img src="https://placehold.co/180x140?text=Biryani"
+                 alt="Biryani">
+            <h3>Biryani 🍛</h3>
+            <p>Price: ₹180</p>
+            <button onclick="order('Biryani',180)">
+                Order Now
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Food Corner provides tasty and delicious food.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: foodcorner@gmail.com</p>
+    <p>Phone: 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 Food Corner. All Rights Reserved.</p>
+</footer>
+
+<script>
+function order(food, price) {
+    alert(
+        "Thank you for choosing Food Corner!\n" +
+        "Food: " + food + "\n" +
+        "Price: ₹" + price
+    );
+}
+</script>
+
+</body>
+</html>
